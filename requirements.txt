@@ -2,4 +2,6 @@ opencv-python-headless
 numpy
 xgboost
 joblib
-gradio
+streamlit
+scikit-learn
+pillow
